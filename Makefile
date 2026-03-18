@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 # Version info
-VERSION ?= 9.1.0
-DATE ?= 2026-01-20
+VERSION ?= 12.0.0
+DATE ?= 2026-03-18
 
 # Path to the code repo.
 VALKEY_ROOT ?= ../valkey
